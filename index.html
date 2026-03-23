@@ -2,47 +2,72 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>For My Favorite Emop 🖤💖</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>I'm Sorry! 🖤💖</title>
     <link rel="stylesheet" href="style1.css">
 </head>
 <body>
 
-    <section class="slide slide-1">
-        <div class="content">
-            <span class="emoji">🥺</span>
-            <h1>I messed up.</h1>
-            <p>Scroll down for my formal apology...</p>
-        </div>
-    </section>
-
-    <section class="slide slide-2">
-        <div class="content">
-            <h2>I forgot the sacred word.</h2>
-            <div class="word-box">
-                <h1 class="glitch">EMOP</h1>
+    <div class="slider">
+        <div class="slide active" style="background-color: #121212; color: white;">
+            <div class="content">
+                <span class="emoji">🥺</span>
+                <h1>I messed up.</h1>
+                <p>I forgot the most important word...</p>
             </div>
-            <p><strong>Emo + K-pop</strong><br>The only vibe that matters.</p>
         </div>
-    </section>
 
-    <section class="slide slide-3">
-        <div class="content">
-            <h2>Wait, there's more...</h2>
-            <ul class="extra-list">
-                <li>✨ I will listen to your favorite K-pop b-side 5 times.</li>
-                <li>🎸 I'll let you pick my next "emo" playlist song.</li>
-                <li>🥤 I owe you a drink/snack next time we meet.</li>
-            </ul>
+        <div class="slide" style="background: linear-gradient(180deg, #121212, #ff7eb9); color: white;">
+            <div class="content">
+                <h2>I forgot about...</h2>
+                <div class="word-box">
+                    <h1 class="glitch">EMOP</h1>
+                </div>
+                <p>The perfect mix of Emo & K-pop.</p>
+            </div>
         </div>
-    </section>
 
-    <section class="slide slide-4">
-        <div class="content">
-            <h1>Forgive me?</h1>
-            <button onclick="alert('Yay! Emop energy restored! 🎸💖')">Yes, I forgive you</button>
+        <div class="slide" style="background-color: #ffafcc; color: #333;">
+            <div class="content">
+                <h2>How I'll make it up:</h2>
+                <ul class="extra-list">
+                    <li>✨ 5 K-pop songs on my playlist.</li>
+                    <li>🎸 You pick my next emo banger.</li>
+                    <li>🥤 Snacks are on me next time.</li>
+                </ul>
+            </div>
         </div>
-    </section>
 
+        <div class="slide" style="background-color: #ffffff; color: #ff4d6d;">
+            <div class="content">
+                <h1>Forgive me?</h1>
+                <p>Click below to end my "cooked" era.</p>
+                <br>
+                <button onclick="alert('Emop Power! 🎸💖')">I Forgive You</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        let currentSlide = 0;
+
+        function nextSlide() {
+            // Remove active class from current slide
+            slides[currentSlide].classList.remove('active');
+            
+            // Move to next slide, or stop at the last one
+            if (currentSlide < slides.length - 1) {
+                currentSlide++;
+                slides[currentSlide].classList.add('active');
+            } else {
+                // Keep the last slide (the "Forgive Me" button) visible
+                slides[currentSlide].classList.add('active');
+            }
+        }
+
+        // Change slide every 4 seconds (4000ms)
+        setInterval(nextSlide, 4000);
+    </script>
 </body>
 </html>
